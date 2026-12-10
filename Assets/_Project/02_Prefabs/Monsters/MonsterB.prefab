@@ -344,12 +344,22 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 2e270bbdce1b8c748b291af36e69ca4d, type: 3}
   - {fileID: 21300000, guid: f02973389db04a547b4ce6da3f789cb6, type: 3}
   - {fileID: 21300000, guid: 84405976c0b15ad4d8224fea1bf56b79, type: 3}
+  - {fileID: 21300000, guid: 286e9ebb057d1984ca8c76793ff81183, type: 3}
+  - {fileID: 21300000, guid: ec71131686b1e324c8c62e0a5f84b564, type: 3}
+  - {fileID: 21300000, guid: 9f095a2ecb61c704884fbf0411c05e72, type: 3}
+  - {fileID: 21300000, guid: fd29c9ca243494a4f8f9aaaeee244575, type: 3}
+  - {fileID: 21300000, guid: e1de1bc13fde6604087a9b558b373960, type: 3}
   walkFrames:
   - {fileID: 21300000, guid: 70820e771581e9a4293cf794e71550a4, type: 3}
   - {fileID: 21300000, guid: 8d49fe018b41619419edf91fc25fd10e, type: 3}
   - {fileID: 21300000, guid: aaca677747e4aba4a94c58675b927f04, type: 3}
   - {fileID: 21300000, guid: b55e4887157dfea469eb6e0754f33e50, type: 3}
   - {fileID: 21300000, guid: 4e124723385a29f45b682889de689cfa, type: 3}
+  - {fileID: 21300000, guid: 37c334b2b4f99f14eb264a547e1c6801, type: 3}
+  - {fileID: 21300000, guid: fdcbd1273e38c5f499e827f989d309e7, type: 3}
+  - {fileID: 21300000, guid: a6f5ca67332f7394ca9b6f96897b4b67, type: 3}
+  - {fileID: 21300000, guid: c123c23f548108547b6e434f592cd885, type: 3}
+  - {fileID: 21300000, guid: c6892adad161aa34f81421aad49b5137, type: 3}
   attack1Frames:
   - {fileID: 21300000, guid: 0407d00ebe3e43baa881974acc52d9f4, type: 3}
   - {fileID: 21300000, guid: 3e2a0a1b9f0946bf866c4ca72432f6b7, type: 3}
@@ -359,10 +369,6 @@ MonoBehaviour:
   - {fileID: 21300000, guid: d9a4d6627d6546db8bcb10042947b898, type: 3}
   - {fileID: 21300000, guid: 0b6943bab8aa49e182b60920b4b77ea7, type: 3}
   - {fileID: 21300000, guid: 337bb5ec456142bd8d1089a9441237f0, type: 3}
-  - {fileID: 21300000, guid: b3b0c15ffe264b61a13c7f8b3fcd7e91, type: 3}
-  - {fileID: 21300000, guid: 9e94db83f06a43b79cfeaa391ed8bad8, type: 3}
-  - {fileID: 21300000, guid: 081c915afbd94b59b3defef1b2d3152a, type: 3}
-  - {fileID: 21300000, guid: 2aa931e8fc1945e99f792cbc9fccb406, type: 3}
   attack2Frames:
   - {fileID: 21300000, guid: 56e0ca3da8f044d18d4d1e87ee3ff388, type: 3}
   - {fileID: 21300000, guid: d4b5b1be4b2f4945bed29169a1da97ce, type: 3}

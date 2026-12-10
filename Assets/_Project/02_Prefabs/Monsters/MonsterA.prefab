@@ -178,11 +178,6 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 5b5127ffc8c55ba4e8df16ab43e928f1, type: 3}
   - {fileID: 21300000, guid: 63788f48d15541c44b22163d2dbc2f39, type: 3}
   - {fileID: 21300000, guid: 6525d3fb1bd30b94b89ac8c3733e9674, type: 3}
-  - {fileID: 21300000, guid: 15213a76872978b46a893a10924c2aa5, type: 3}
-  - {fileID: 21300000, guid: eefcc4a54fd5d324c898fc9326d5d01b, type: 3}
-  - {fileID: 21300000, guid: a799ceb63323da84283b309fbce2ebf3, type: 3}
-  - {fileID: 21300000, guid: 6c7167d658473c14dbda333c5ac13097, type: 3}
-  - {fileID: 21300000, guid: 172db3e97e73c944cb02d986a7dc9925, type: 3}
   attackFrames:
   - {fileID: 21300000, guid: bbfa598819ea4e10941cd0ccd8d046d7, type: 3}
   - {fileID: 21300000, guid: 58c973e7ea624ca59148ac898837da78, type: 3}

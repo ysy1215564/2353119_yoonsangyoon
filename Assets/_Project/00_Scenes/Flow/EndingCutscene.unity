@@ -444,6 +444,8 @@ MonoBehaviour:
     video: {fileID: 0}
   - image: {fileID: 21300000, guid: f39a3318723977746a4b8d70d1364ede, type: 3}
     video: {fileID: 0}
+  - image: {fileID: 0}
+    video: {fileID: 32900000, guid: 5df0b0d3fde08274b81ad898744fb132, type: 3}
   prevButtonObject: {fileID: 2032162175}
   nextSceneName: Title
 --- !u!4 &420365790
