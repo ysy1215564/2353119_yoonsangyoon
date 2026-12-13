@@ -209,12 +209,9 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 3e5ffe75ecc59be4692c7b783df61af7, type: 3}
   projectileFrames:
   - {fileID: 21300000, guid: c019f4cb862084842b4bc8e44945d21e, type: 3}
-  - {fileID: 21300000, guid: 3d3a7d0252b7a5f4e864560970f4ace4, type: 3}
-  - {fileID: 21300000, guid: e7683bc39f6697948a14e057b0879e54, type: 3}
-  - {fileID: 21300000, guid: fbeb87cff900af64ab375c07d2fb3473, type: 3}
-  - {fileID: 21300000, guid: 2a276843a92b0b4448d1eacb9911b2cd, type: 3}
-  - {fileID: 21300000, guid: d3d2737badcda124ab00b6ff15e8ba89, type: 3}
-  - {fileID: 21300000, guid: d0e96befb0e46594eab4cd10cfe9d60e, type: 3}
+  - {fileID: 21300000, guid: c019f4cb862084842b4bc8e44945d21e, type: 3}
+  - {fileID: 21300000, guid: c019f4cb862084842b4bc8e44945d21e, type: 3}
+  - {fileID: 21300000, guid: c019f4cb862084842b4bc8e44945d21e, type: 3}
   projectileTarget: {fileID: 0}
   projectileSpawnOffset: {x: 0.2, y: 3.3, z: 0}
   projectileTargetAimOffset: {x: 0, y: 1.25, z: 0}
