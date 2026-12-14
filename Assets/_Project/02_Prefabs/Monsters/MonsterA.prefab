@@ -226,15 +226,15 @@ MonoBehaviour:
   - 0.1429
   attackDamageFrame: 3
   attackSfx:
-    clip: {fileID: 8300000, guid: 00edbd345f77b5145a339ed4da43f264, type: 3}
+    clip: {fileID: 8300000, guid: 8e2119c25f24bc5438ecf496c155e937, type: 3}
     volume: 1
     pitchVariance: 0.05
   hitSfx:
-    clip: {fileID: 8300000, guid: e5625eaa9ffb39642b97e8d39d447e66, type: 3}
+    clip: {fileID: 8300000, guid: 4f9403b3826378441b90b0d0ee078d22, type: 3}
     volume: 1
     pitchVariance: 0.05
   deathSfx:
-    clip: {fileID: 8300000, guid: d553eeb1ef3017143ab170f8426c29a9, type: 3}
-    volume: 1
+    clip: {fileID: 8300000, guid: ca9ba25d0e0a9654db9f5f3c677d3607, type: 3}
+    volume: 0.3
     pitchVariance: 0.05
   attackSwingFrame: 3
