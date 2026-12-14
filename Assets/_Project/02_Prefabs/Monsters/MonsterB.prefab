@@ -292,7 +292,7 @@ BoxCollider2D:
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0}
-    oldSize: {x: 5.8333335, y: 9.166667}
+    oldSize: {x: 6.6666665, y: 9.166667}
     newSize: {x: 5.8333335, y: 5.8333335}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
@@ -347,8 +347,6 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 286e9ebb057d1984ca8c76793ff81183, type: 3}
   - {fileID: 21300000, guid: ec71131686b1e324c8c62e0a5f84b564, type: 3}
   - {fileID: 21300000, guid: 9f095a2ecb61c704884fbf0411c05e72, type: 3}
-  - {fileID: 21300000, guid: fd29c9ca243494a4f8f9aaaeee244575, type: 3}
-  - {fileID: 21300000, guid: e1de1bc13fde6604087a9b558b373960, type: 3}
   walkFrames:
   - {fileID: 21300000, guid: 70820e771581e9a4293cf794e71550a4, type: 3}
   - {fileID: 21300000, guid: 8d49fe018b41619419edf91fc25fd10e, type: 3}
@@ -358,8 +356,6 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 37c334b2b4f99f14eb264a547e1c6801, type: 3}
   - {fileID: 21300000, guid: fdcbd1273e38c5f499e827f989d309e7, type: 3}
   - {fileID: 21300000, guid: a6f5ca67332f7394ca9b6f96897b4b67, type: 3}
-  - {fileID: 21300000, guid: c123c23f548108547b6e434f592cd885, type: 3}
-  - {fileID: 21300000, guid: c6892adad161aa34f81421aad49b5137, type: 3}
   attack1Frames:
   - {fileID: 21300000, guid: 0407d00ebe3e43baa881974acc52d9f4, type: 3}
   - {fileID: 21300000, guid: 3e2a0a1b9f0946bf866c4ca72432f6b7, type: 3}
@@ -380,16 +376,10 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 301eb37247e5488da5397f985a800db7, type: 3}
   - {fileID: 21300000, guid: 235369543ec048cda9970fd8405698e4, type: 3}
   - {fileID: 21300000, guid: c80d57b4429647f68bb72977d685315b, type: 3}
-  - {fileID: 21300000, guid: 9847c3b98b134d5e9c99ed1e3fdd0caf, type: 3}
-  - {fileID: 21300000, guid: bb4b7166980641628db3db8cd59603fc, type: 3}
-  - {fileID: 21300000, guid: d165b5a60c6c43f5a55a10cd937643c0, type: 3}
-  - {fileID: 21300000, guid: 3f94c2c6326d4a1bb2a6f4712b42f2ac, type: 3}
-  - {fileID: 21300000, guid: bdf049d829b74543a24bf6d984e660dd, type: 3}
-  - {fileID: 21300000, guid: 5d9336ffda5e43c68c6f866d4f6bee0c, type: 3}
-  - {fileID: 21300000, guid: c8c7d13c8402444eafdc9153d67f2958, type: 3}
   hitFrames:
   - {fileID: 21300000, guid: 8b675f076ab9e1446925d48fe3c7f467, type: 3}
   - {fileID: 21300000, guid: 019310e61a4b4fc498a517e2997f9ed7, type: 3}
+  - {fileID: 21300000, guid: 84cd182367647f3469b11357f9d1b794, type: 3}
   deathFrames:
   - {fileID: 21300000, guid: 53512576c609c6c44b228067db1d37ae, type: 3}
   - {fileID: 21300000, guid: 4171b6ea9cb5b7b44abb9a172329f487, type: 3}
@@ -419,16 +409,7 @@ MonoBehaviour:
   hitFrameTimes: []
   deathFrameTimes: []
   attack1EffectRenderer: {fileID: 8064149804710447461}
-  attack1EffectFrames:
-  - {fileID: 21300000, guid: 87f750a6de2f3f645bdac34a6652db4d, type: 3}
-  - {fileID: 21300000, guid: 764680546e160784abebe20710349412, type: 3}
-  - {fileID: 21300000, guid: 5d39a9910805b2d4cacf9dbc85c0606b, type: 3}
-  - {fileID: 21300000, guid: e34c8513d07e9c84ea16c324ea095e6c, type: 3}
-  - {fileID: 21300000, guid: 07e919d1033aa214589724bee577d0f9, type: 3}
-  - {fileID: 21300000, guid: 8d1c1c62fa306164c9f37016884f2401, type: 3}
-  - {fileID: 21300000, guid: 67bd53e14033b3a44963f963527f5cfc, type: 3}
-  - {fileID: 21300000, guid: 5f9cdc797f93f1747be8b93d04ef3640, type: 3}
-  - {fileID: 21300000, guid: c780672f8dcffef48b79c3f42fc303c0, type: 3}
+  attack1EffectFrames: []
   attack1EffectStartFrame: 5
   attack1EffectOffset: {x: -1.85, y: 2.6, z: 0}
   attack1EffectScale: {x: 0.9, y: 0.9, z: 1}
@@ -439,10 +420,12 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 0845730eccfdba442b0c30b0b11d1718, type: 3}
   - {fileID: 21300000, guid: 6a08dce2c91df4e4e8b08438e98e8291, type: 3}
   - {fileID: 21300000, guid: cfcca91f464e8b84393b476a16e2e55f, type: 3}
-  attack2EffectStartFrame: 8
+  - {fileID: 21300000, guid: 53fe8f70c203f8248b435a5978966ca8, type: 3}
+  - {fileID: 21300000, guid: 2ae996f207e8c4a449a44870b9ddbf8e, type: 3}
+  attack2EffectStartFrame: 4
   attack2EffectOffset: {x: -3.85, y: 1.9, z: 0}
   attack2EffectScale: {x: 0.6, y: 0.6, z: 1}
-  attack2DamageFrame: 8
+  attack2DamageFrame: 4
   attack1Sfx:
     clip: {fileID: 8300000, guid: 50419ca7116ccb94a9ba71f41db6fca0, type: 3}
     volume: 1
