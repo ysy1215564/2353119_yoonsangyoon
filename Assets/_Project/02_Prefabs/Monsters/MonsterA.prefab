@@ -164,7 +164,7 @@ MonoBehaviour:
   groundCheckDistance: 0.25
   hurtBoxSize: {x: 1.8, y: 2.6}
   hurtBoxOffset: {x: 0, y: 1.3}
-  attackBoxSize: {x: 2.2, y: 2}
+  attackBoxSize: {x: 1.8, y: 2}
   attackBoxOffset: {x: -1.4, y: 1.1}
   hpDisplayHeightOverride: 2.8
   idleFrames:
@@ -178,6 +178,9 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 5b5127ffc8c55ba4e8df16ab43e928f1, type: 3}
   - {fileID: 21300000, guid: 63788f48d15541c44b22163d2dbc2f39, type: 3}
   - {fileID: 21300000, guid: 6525d3fb1bd30b94b89ac8c3733e9674, type: 3}
+  - {fileID: 21300000, guid: 15213a76872978b46a893a10924c2aa5, type: 3}
+  - {fileID: 21300000, guid: eefcc4a54fd5d324c898fc9326d5d01b, type: 3}
+  - {fileID: 21300000, guid: a799ceb63323da84283b309fbce2ebf3, type: 3}
   attackFrames:
   - {fileID: 21300000, guid: bbfa598819ea4e10941cd0ccd8d046d7, type: 3}
   - {fileID: 21300000, guid: 58c973e7ea624ca59148ac898837da78, type: 3}
@@ -195,6 +198,7 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 664ab7c2e228db94aab8a58042017fd0, type: 3}
   - {fileID: 21300000, guid: 816c9ab7b5edd0c4ca50a45a198019c5, type: 3}
   - {fileID: 21300000, guid: 1778b226031a841488b092c19119762a, type: 3}
+  - {fileID: 21300000, guid: 4131eb818715e2e4dac50e60b1992c0e, type: 3}
   idleFrameTimes:
   - 0.1667
   - 0.1667
@@ -220,7 +224,7 @@ MonoBehaviour:
   - 0.1429
   - 0.1429
   - 0.1429
-  attackDamageFrame: 4
+  attackDamageFrame: 3
   attackSfx:
     clip: {fileID: 8300000, guid: 00edbd345f77b5145a339ed4da43f264, type: 3}
     volume: 1
