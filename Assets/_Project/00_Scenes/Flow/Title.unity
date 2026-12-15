@@ -3191,7 +3191,7 @@ MonoBehaviour:
   sfxSlider: {fileID: 1960056118}
   menuController: {fileID: 1039545466}
   sfxPreviewSource: {fileID: 2084639265}
-  sfxPreviewClip: {fileID: 8300000, guid: ef88b2076dd51924bb500b32160bcd56, type: 3}
+  sfxPreviewClip: {fileID: 8300000, guid: 80cce03ceb2c62e49b06ecab3b6c56f1, type: 3}
 --- !u!82 &2084639265
 AudioSource:
   m_ObjectHideFlags: 0
